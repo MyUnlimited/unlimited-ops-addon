@@ -4,7 +4,7 @@
 # Name und Seitenleiste (Owner 2026-11-17): "Unlimited Betrieb", in der Seitenleiste kurz "Unlimited". slug bleibt
 # unlimited_ops: Der Supervisor fuehrt die App und ihren Datenordner unter dem slug, ein neuer gaebe eine neue App.
 name: Unlimited Betrieb
-version: '0.3.72'
+version: '0.3.73'
 slug: unlimited_ops
 description: Betriebswerkzeug für Unlimited
 url: https://github.com/MyUnlimited/unlimited-ops
@@ -24,7 +24,7 @@ ingress_port: 8099
 ports:
   8100/tcp: 8100
 ports_description:
-  8100/tcp: API für ops aus dem Heimnetz (nur 10.10.10.0/24, mit Token)
+  8100/tcp: API für Unlimited Betrieb aus dem Heimnetz (nur 10.10.10.0/24, mit Token)
 panel_icon: mdi:server-network
 panel_title: Unlimited
 # Home Assistant (Owner 2026-11-19, docs/neubau.md Abschnitt 2): Sensoren und Knoepfe ueber MQTT-Discovery mit dem
